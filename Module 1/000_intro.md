@@ -92,14 +92,14 @@ purpose.
 -   **Examples:** 4G LTE and 5G mobile networks.
 
 ### Coverage comparison
-
+```text
   Network type   Typical coverage              Example
   -------------- ----------------------------- ---------------------------------
   WPAN           Around a person               Bluetooth
   WLAN           Home, office, building        Wi-Fi
   WMAN           City or metropolitan area     Metropolitan wireless broadband
   WWAN           Regional, national or wider   Cellular network
-
+```
 ## 1.5 Characteristics of Wireless Networks
 
 1.  **Mobility:** Users can communicate while moving within the
@@ -174,34 +174,34 @@ purpose.
     office connectivity.
 
 ## 1.9 Wireless Network vs Wired Network
-
-  -----------------------------------------------------------------------
-  Basis                   Wireless network        Wired network
+```text
   ----------------------- ----------------------- -----------------------
-  Medium                  Electromagnetic waves   Physical cables
+  Basis                   Wireless network          Wired network
+  ----------------------- ----------------------- -----------------------
+  Medium                  Electromagnetic waves      Physical cables
                           through air or space    
 
-  Mobility                Supports mobility       Usually limited by
-                          within coverage         cable connection
+  Mobility                Supports mobility         Usually limited by
+                          within coverage            cable connection
 
-  Installation            Often easier where      Requires cable
-                          cabling is difficult    installation
+  Installation            Often easier where         Requires cable
+                          cabling is difficult      installation
 
-  Flexibility             Devices can be moved    Moving devices may
-                          more easily             require rewiring
+  Flexibility             Devices can be moved      Moving devices may
+                          more easily               require rewiring
 
-  Interference            Can be affected by      Generally less affected
-                          radio interference      by radio interference
+  Interference            Can be affected by         Generally less affected
+                          radio interference        by radio interference
 
-  Security                Requires protection of  Physical access to the
-                          radio communication     cable/network is an
-                                                  important concern
+  Security                Requires protection of    Physical access to the
+                          radio communication       cable/network is an
+                                                    important concern
 
-  Performance             Can vary with signal    Often more predictable
-                          conditions and shared   for a properly
-                          usage                   installed link
+  Performance             Can vary with signal      Often more predictable
+                          conditions and shared     for a properly
+                          usage                     installed link
   -----------------------------------------------------------------------
-
+```
 ## 1.10 Short Hinglish Explanation
 
 Wireless network ka matlab hai **bina wire ke devices ke beech data
@@ -425,7 +425,7 @@ internet ke saath IoT devices ko connect karna aur low-latency
 applications ko support karna bhi hai.
 
 ## 2.8 Comparison of Different Generations
-
+```text
   --------------------------------------------------------------------------------------
   Feature        1G              2G          3G            4G             5G
   -------------- --------------- ----------- ------------- -------------- --------------
@@ -457,9 +457,10 @@ applications ko support karna bhi hai.
                                                                           enhanced
                                                                           broadband
   --------------------------------------------------------------------------------------
+```
 
 ## 2.9 Important Technologies Associated with Generations
-
+```text
   Technology     Associated generation   Full form
   -------------- ----------------------- --------------------------------------------
   AMPS           1G                      Advanced Mobile Phone System
@@ -474,6 +475,7 @@ applications ko support karna bhi hai.
   LTE            4G technology           Long-Term Evolution
   LTE-Advanced   4G                      Long-Term Evolution Advanced
   5G NR          5G                      Fifth Generation New Radio
+```
 
 ## 2.10 Conclusion
 

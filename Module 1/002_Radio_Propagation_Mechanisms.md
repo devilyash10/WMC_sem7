@@ -36,9 +36,7 @@ The reflecting surface may include:
 
 ### **Diagram**
 
-[Antenna And Propagation Theory at Joan Mealey blog](https://images.openai.com/static-rsc-4/ug86rLUFQGTbnvPlZkYwiudkQqwxQM6L_STEqk0hcdlnn7aQeWB8IE1E_xDXqWdHIfnfTrGake-nzdL5gkgxMKTx57uN3GKcenGBR6I2uaYvy4_aJB72aNFGwcIE8IX3PfbZ37ANer1gctfNuIoCAmSOSl5fkR3WNC20OSJtCng?purpose=inline)
-
-[storage.googleapis.com](https://storage.googleapis.com/dhgbzzgbnjmihe/antenna-and-propagation-theory.html?utm_source=chatgpt.com)
+![alt text](image-39.png)
 
 ### **Important Points**
 
@@ -70,9 +68,7 @@ It allows wireless signals to reach areas where a direct line-of-sight path is b
 
 ### **Diagram**
 
-[Notes for Electromagnetic spectrum, imaging and applications - MYP](https://images.openai.com/static-rsc-4/w6UvpYIt3jxYCjCpHFFYP4gj56S6-bm5U7mH-3DM6gXc7nUYkvUrqKUUuf5mBcpJ73a-d1fwce5ADtPGerRyMXI6A6BNCom4yCPgydGYdXxneeKnwGw2L2-JKUbdFTA04Lsc95kAORQyMaHUNKIY3lQZrjMxKVvBKkQlQGa0AWw?purpose=inline)
-
-[revisiondojo.com](https://www.revisiondojo.com/myp/myp-physics/myp-physics-electromagnetic-spectrum-imaging-and-applications/notes?utm_source=chatgpt.com)
+![alt text](image-38.png)
 
 ### **Important Points**
 
@@ -113,9 +109,7 @@ Unlike reflection, where energy is mainly redirected from a relatively large sur
 
 ### **Diagram**
 
-[Scattering of the signal path. | Download Scientific Diagram](https://images.openai.com/static-rsc-4/GvmE6QvgznAj4lvMYn1tqFt7Vt-M0SeXQYGTpjxxEJRyc01yLzrRdDVMaAHQAudIO2WBddts6xGMYYje8z99BhvAamlrmVQu5f__YPE4QsV9TrWIP6iaPFnBzH2stStKyhdzFsc3zgvd1WDJ68U8Ctfck9ldt1cGngU8DDBkCZc?purpose=inline)
-
-[researchgate.net](https://www.researchgate.net/figure/Scattering-of-the-signal-path_fig4_340084245?utm_source=chatgpt.com)
+![alt text](image-37.png)
 
 ### **Important Points**
 
@@ -156,9 +150,7 @@ For example, in an urban area:
 
 This phenomenon results in **multipath propagation**.
 
-[Why Antenna Specs Don't Tell the Whole RF Story - CEL](https://images.openai.com/static-rsc-4/0LaZoNiF97hPKlbZ8JUtPRrQdiAyl00HxI-DieezxYo9XNzjFGSPVbg8KGc5n1iIJY6V6CIf1AkprNOS0A5bMIJKcCepPHeRJtzhhU0ypcolTMRH7Cmc680Gjt22aEUZOH9dsRlv62ip7mPd448UUcLZUij8dYK7H1BYUYXG1s8?purpose=inline)
-
-[cel.com](https://www.cel.com/blog/rf-throughput-vs-antenna-specs/?utm_source=chatgpt.com)
+![alt text](image-36.png)
 
 ### **Effects of Multipath Propagation**
 
