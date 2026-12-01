@@ -12,9 +12,7 @@ The main purpose of a cellular system is to provide continuous communication whi
 
 The operation of a cellular system mainly involves the following components:
 
-[Diagram Of Basic Cellular System Cellular Javatpoint](https://images.openai.com/static-rsc-4/3m67B5Iy7d0rF_xXc1fGyWwIE9u4ruvkP5ux0but1QNGpwvnlnbnYjCnvPD9MOiraikONrgOgxZGoIWXa09zRgyMb9_M_TWUVTQp00bgUveFGoVq9PzkpJcUXjgV0vN32E7PFQGOjXaL6iVhvqS26aQWhzhZ3tvzUHne3aBBWWs?purpose=inline)
-
-[pomijeewsschematic.z14.web.core.windows.net](https://pomijeewsschematic.z14.web.core.windows.net/diagram-of-basic-cellular-system.html?utm_source=chatgpt.com)
+![alt text](image-2.png)
 
 1. **Mobile Station (MS):** The mobile phone or device used by the subscriber to make and receive calls.
 2. **Base Station (BS):** Communicates wirelessly with mobile stations within its cell. It sends and receives radio signals.
@@ -66,9 +64,7 @@ Frequency reuse is one of the most important features of a cellular system.
 - The same frequencies can be reused in different cells that are sufficiently separated.
 - This increases the capacity of the cellular network without requiring additional spectrum.
 
-[PPT - Chapter 5 PowerPoint Presentation, free download - ID:1548268](https://images.openai.com/static-rsc-4/NcFxDqw0ppPDk2-L_3rToBLUKGVvAsUdbU2jA9mA5ceM8m-EwnhpB3Y-N255XuYdGnursx3h2Vd3t1cwf8nes7dSgRPk7blvRnYe07TIixNkIESCxlydWZwVjaZusvyKnbSWRrTA0Wo9NtmhMAQxwLJ3jg9LUDfIzqDq0FLhEy8?purpose=inline)
-
-[slideserve.com](https://www.slideserve.com/micah/chapter-5-powerpoint-ppt-presentation?utm_source=chatgpt.com)
+![alt text](image-21.png)
 
 **Example:** If one cell uses frequency group A, another sufficiently distant cell can also use group A without causing unacceptable interference.
 

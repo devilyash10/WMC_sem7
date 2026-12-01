@@ -12,7 +12,9 @@ The **Co-Channel Interference Reduction Factor (C)** represents the ratio of the
 
 It is given by:
 
-\[ \boxed{C=\frac{D}{R}} \]
+![alt text](image-22.png)
+
+\[\boxed{C = \frac{D}{R}}\]
 
 Where:
 
@@ -32,7 +34,7 @@ Where:
 
 For a hexagonal cellular system, the co-channel reuse ratio is:
 
-\[ \boxed{C=\frac{D}{R}=\sqrt{3N}} \]
+\[\boxed{C=\frac{D}{R}=\sqrt{3N}} \]
 
 Where:
 
