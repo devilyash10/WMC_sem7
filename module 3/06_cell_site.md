@@ -10,9 +10,7 @@ It generally contains antennas, radio equipment, power supply and other communic
 
 A cell site is commonly called a **cellular tower site** or **base station site**.
 
-[Telecom Tower Components: Towers, Antennas, Feeder Cables & More | Mohamad Moalla posted on the topic | LinkedIn](https://images.openai.com/static-rsc-4/0LHZpyIlXkIMudAjR-wf8A1gidRvYkQjqSpv-kP3-VfnmKO9TxjGNaoGgXl_XCC9QQM7YcsFms_pkFJHvkl3NrDzSvTVv6os3CR-Lk-44qOPcjrO0ecV_J56iboXcmFO1fN7p3wBCP_Bv5qOBkHj_Qq7y2i7-gAagS1CoA4oBBQ?purpose=inline)
-
-[linkedin.com](https://www.linkedin.com/posts/mohamad-moalla-a0144a18_real-telecom-tower-site-components-a-telecom-activity-7444986299884793856-fdpy?utm_source=chatgpt.com)
+![alt text](image-10.png)
 
 ### **2. Main Components of a Cell Site**
 
@@ -69,23 +67,26 @@ The location of a cell site is selected by considering:
 
 ### **5. Types of Cell Sites**
 
-[Estación base de telefonía móvil tipo RNC | Mediateca de EducaMadrid](https://images.openai.com/static-rsc-4/jr_eHnbvTBXFRCMKg6I8GG3T98ULlXnQMa469XO8wXDdM1EIGoHTMmhEI8MEMbLv7GUdMY5MiPkLkPUhbZrcgP7Bwz7Remo2VWavSHFtPyEt4_wU0VcIK19zb1kah9lkHLd1wGgxSAdbfWYzbpLpxmRGl_Gnbz8A5x_7RP3WgKU?purpose=inline)
 
 **1. Rooftop Cell Site**
 
 Antennas are installed on building rooftops. Commonly used in cities where tower space is limited.
 
-[Monopoles - Sabre Industries, Inc.](https://images.openai.com/static-rsc-4/3hWM50tM2-CoKWPIk34FTfXUed3qsomok-9EctmL4J3OnraMVlr9KXGkMAGY7VO5wuQ1oyLyY2Laz1NnoK-gEXI688IXUDkqZaqa6tjBGZjhvVO_aZd48OErjG7DcEAG4laDc3PBfjFfNPlqDintOoHaTJ_0NYSZ39FTxqqyc7k?purpose=inline)
+![alt text](image-11.png)
+
 
 **2. Ground-Based Cell Site**
 
 Antennas are installed on towers or poles on the ground. Commonly used in suburban and rural areas.
 
-[Cell Phone Company Antenna Poles - City of Minneapolis](https://images.openai.com/static-rsc-4/06Y_vjSby8qJbP2enMOR-NS9uWGp3T3uLI6L-rbX4FbTKbtXHtqRH9wAcx_S2P7CU8-_OiWYgQdmc2m_t0fIhfegDPnuuJrvYyGinobQd-UcSr-xnozCcn_uXF8-ozgpf8MYxenxODwRwDP_Qy59ait5I7K4AxzvD1jU5dyMj1o?purpose=inline)
+![alt text](image-12.png)
+
 
 **3. Small Cell Site**
 
 Compact radio equipment installed on street poles or buildings to improve coverage and capacity in smaller areas.
+
+![alt text](image-13.png)
 
 ### **6. Cell Site vs Cell**
 

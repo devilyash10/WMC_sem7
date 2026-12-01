@@ -16,7 +16,7 @@ Antenna height refers to the vertical distance of an antenna from the ground or 
 
 There are two important antenna heights in cellular communication:
 
-**1. Base Station Antenna Height (**\\(h_b\\)**)**
+**1. Base Station Antenna Height (**\(h_b\)**)**
 
 - It is the height of the transmitting antenna installed at the cell site.
 - It is generally installed on towers or rooftops.
