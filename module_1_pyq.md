@@ -110,12 +110,12 @@ Friis Transmission Equation:
 
 Where:
 
-- \\(P_r\\) = Received power.
-- \\(P_t\\) = Transmitted power.
-- \\(G_t\\) = Transmitting antenna gain.
-- \\(G_r\\) = Receiving antenna gain.
-- \\(\lambda\\) = Wavelength.
-- \\(d\\) = Distance.
+- \(P_r\) = Received power.
+- \(P_t\) = Transmitted power.
+- \(G_t\) = Transmitting antenna gain.
+- \(G_r\) = Receiving antenna gain.
+- \(\lambda\) = Wavelength.
+- \(d\) = Distance.
 
 **B. Two-Ray Ground Reflection Model**
 
@@ -384,9 +384,7 @@ Propagation modes refer to the different ways in which electromagnetic waves tra
 
 The three main propagation modes are:
 
-[NASA's mini satellites to study factors causing signal distortion](https://images.openai.com/static-rsc-4/v_FNAZiVEItIOfJVFdj2-zXOF9NgobVvcPBxvo_XW1bnh-X-MMw779zBgnB7jV3_KF35eizUGDNzYXPPcXypi9T0e3zcqz-bZr0VbUawMIP_YjxPBprsR0fbjTlc4sAb9g2taD3UR0oSnNyddl4voNkQTwrZVLCXvMP0AwJhzJE?purpose=inline)
-
-[theweek.in](https://www.theweek.in/news/sci-tech/2019/06/12/NASAs-mini-satellites-to-study-factors-causing-signal-distortion.html?utm_source=chatgpt.com)
+![alt text](image-6.png)
 
 **1. Ground Wave Propagation**
 

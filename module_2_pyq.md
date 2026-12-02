@@ -70,7 +70,6 @@ Where:
 - \(I\) = Total interference power.
 
 ### **3. Explanation**
-
 ![alt text](image-4.png)
 
 In a cellular network, multiple base stations operate using radio frequencies. Signals from other users or neighbouring cells may interfere with the desired signal.
@@ -125,6 +124,10 @@ GSM architecture is mainly divided into four major subsystems:
 2. Base Station Subsystem (BSS)
 3. Network and Switching Subsystem (NSS)
 4. Operation and Support Subsystem (OSS)
+
+
+![alt text](image-7.png)
+![alt text](image-8.png)
 
 ![alt text](image-3.png)
 
